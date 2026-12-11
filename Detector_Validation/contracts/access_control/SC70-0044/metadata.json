@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0044",
+  "registered_order": 44,
+  "parent_attempt_id": "RA70-0044",
+  "contract_id": "suicidal/suicidal_mask.sol",
+  "category": "access_control",
+  "original_path": "contracts/access_control/SC70-0044/original.sol",
+  "candidate_path": "contracts/access_control/SC70-0044/candidate.sol",
+  "original_sha256": "cc39a3d131a5539894abb6f65fe904cf85b103952a86640cdea16c580ab7c30b",
+  "candidate_sha256": "ddfea1a24892aa80ba2ab9ed342ce0ca04027b0a0e92a47f47de5451b48aa5f8",
+  "original_token_sha256": "3395e2efd2cdfd027fed1378f49913ef1cfedfa1cc56a31726e2775236e1ecc9",
+  "candidate_token_sha256": "4c63ae5787e510fbbc556055bfd82f98cad28dd4af2b26a8cb6d2aa3ac237ead",
+  "execution_tokens_changed": "false",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.4.26",
+  "candidate_solc_version": "0.4.26"
+}

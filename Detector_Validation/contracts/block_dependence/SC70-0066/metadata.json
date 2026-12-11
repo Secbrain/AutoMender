@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0066",
+  "registered_order": 66,
+  "parent_attempt_id": "RD70-0066",
+  "contract_id": "time_manipulation/ether_lotto.sol",
+  "category": "block_dependence",
+  "original_path": "contracts/block_dependence/SC70-0066/original.sol",
+  "candidate_path": "contracts/block_dependence/SC70-0066/candidate.sol",
+  "original_sha256": "6d21f2cc9c79150c48c00a41276e7baa142f6c3fc9ec770bc0884942d1f7f6f4",
+  "candidate_sha256": "3b2482b6dba1c3e0fb88484918e65af7e4c4f98ebe89554f40f916e1ba00dea2",
+  "original_token_sha256": "e6f4c1d4bcb52cd785025432e21c85a99c71c5a26b024bdc9f8892dbef69288b",
+  "candidate_token_sha256": "29d32a817b2b206f3cd25b65671456b37a027efc590a95287fc6a073b1581424",
+  "execution_tokens_changed": "false",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.6.12",
+  "candidate_solc_version": "0.4.26"
+}

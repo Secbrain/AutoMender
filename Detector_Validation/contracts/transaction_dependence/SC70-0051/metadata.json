@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0051",
+  "registered_order": 51,
+  "parent_attempt_id": "RA70-0051",
+  "contract_id": "tod/FindThisHash.sol",
+  "category": "transaction_dependence",
+  "original_path": "contracts/transaction_dependence/SC70-0051/original.sol",
+  "candidate_path": "contracts/transaction_dependence/SC70-0051/candidate.sol",
+  "original_sha256": "711cc0325e268e15e4fe82d4fb4bd5878ada315abd678a6aee7f10a152a04dfa",
+  "candidate_sha256": "0fb6b7d284cf1bc222dbfdd64e11adad053bc279dd68df05fdadc1ad52c5952a",
+  "original_token_sha256": "715028fa9fe6c5bb0c6a68458e63b32c4c85f5369df80c41195146323809af51",
+  "candidate_token_sha256": "144acf557e7a5284a243a70b8edc5a5c65eed6fb43bf0c57eecec3ae3f4e14ae",
+  "execution_tokens_changed": "true",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.4.26",
+  "candidate_solc_version": "0.4.26"
+}

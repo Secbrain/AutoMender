@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0063",
+  "registered_order": 63,
+  "parent_attempt_id": "RD70-0063",
+  "contract_id": "time_manipulation/random_number_generator.sol",
+  "category": "block_dependence",
+  "original_path": "contracts/block_dependence/SC70-0063/original.sol",
+  "candidate_path": "contracts/block_dependence/SC70-0063/candidate.sol",
+  "original_sha256": "87b65dcace9d03fc292f24478214b7c9806f6f703cde818f34a167e608866f80",
+  "candidate_sha256": "d75053921c2bf0668483e644d067111fd623c4509c05510f6d743519ecab7f01",
+  "original_token_sha256": "3d8ece5bcefe10ed465d2a55398060da3e30dcb60e5734bef0bd961a8d962536",
+  "candidate_token_sha256": "af56e4a9e7954efb12aadf517c0dcc7b07ecd4c11f79d54ed0fdea36aa9c2daf",
+  "execution_tokens_changed": "false",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.6.12",
+  "candidate_solc_version": "0.4.26"
+}

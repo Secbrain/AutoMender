@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0026",
+  "registered_order": 26,
+  "parent_attempt_id": "RA70-0026",
+  "contract_id": "unchecked_low_level_calls_and_send/0xf29ebe930a539a60279ace72c707cba851a57707.sol",
+  "category": "unchecked_calls",
+  "original_path": "contracts/unchecked_calls/SC70-0026/original.sol",
+  "candidate_path": "contracts/unchecked_calls/SC70-0026/candidate.sol",
+  "original_sha256": "2aafbc53ce17bf9d5b8d3bfba9dd3d6278f3295bdd9bd279cbc95184bbaf75d6",
+  "candidate_sha256": "8837703bae6eee343e429ea13de39dc6a69f87dffaf3c0a0fa59166c6f786d99",
+  "original_token_sha256": "01c5f1ea66a25abb1fbf06056720a39cf9334586718ffc61e8511d2405e64ae4",
+  "candidate_token_sha256": "dd6a1d3b905b3832ae44d5f577b8ac1044381c91e7f3a496300ae20d3e162eac",
+  "execution_tokens_changed": "true",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.4.26",
+  "candidate_solc_version": "0.4.26"
+}

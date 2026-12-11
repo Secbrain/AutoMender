@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0049",
+  "registered_order": 49,
+  "parent_attempt_id": "RA70-0049",
+  "contract_id": "arbitrary-send/arbitrary_send_0.5.1_mask.sol",
+  "category": "access_control",
+  "original_path": "contracts/access_control/SC70-0049/original.sol",
+  "candidate_path": "contracts/access_control/SC70-0049/candidate.sol",
+  "original_sha256": "9b60d7c098bced8e0f35b57d8874035c67bf9280f53d501f69f7602d8d171d49",
+  "candidate_sha256": "7de35585255dc045fe8f339f4baee579b93474179407495a0196b86283cd0af8",
+  "original_token_sha256": "9c951bc9525a6445d9bda4fdc2efb780b21393bf83bb81cf8962c5b233f538d3",
+  "candidate_token_sha256": "88690ba8d7a7bea803fa7bfad589b0ed5b872d9ee52b3e6b0b4e950638bb5717",
+  "execution_tokens_changed": "false",
+  "original_solc_version": "0.5.17",
+  "reference_solc_version": "0.5.17",
+  "candidate_solc_version": "0.5.17"
+}

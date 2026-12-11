@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0035",
+  "registered_order": 35,
+  "parent_attempt_id": "RA70-0035",
+  "contract_id": "boolean-equal/boolean_equal_mask_1.sol",
+  "category": "optimized_operations",
+  "original_path": "contracts/optimized_operations/SC70-0035/original.sol",
+  "candidate_path": "contracts/optimized_operations/SC70-0035/candidate.sol",
+  "original_sha256": "03eb4c584cebbb7b6f67da1c2e78fe892fc284241cda04f990058f32b4b6d9c8",
+  "candidate_sha256": "a012b2f2094f302fe85b558f1012f156130eaaff58ee0f64d47d3ddf68eba8d5",
+  "original_token_sha256": "4334f676b8629d310e7231c895ca72cf5a7e8c853d07bc8372bb94b8a9f1286d",
+  "candidate_token_sha256": "ad2de250bdab9cc0006a6788bcfc96ebe8fa284b5c732163360f789b76c18e65",
+  "execution_tokens_changed": "false",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.4.26",
+  "candidate_solc_version": "0.4.26"
+}

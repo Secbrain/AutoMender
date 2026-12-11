@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0048",
+  "registered_order": 48,
+  "parent_attempt_id": "RA70-0048",
+  "contract_id": "suicidal/suicidal_1.sol",
+  "category": "access_control",
+  "original_path": "contracts/access_control/SC70-0048/original.sol",
+  "candidate_path": "contracts/access_control/SC70-0048/candidate.sol",
+  "original_sha256": "6ae908584c106ed4872ff78549a2be6a35c6a62082323a0661fff564185dc0eb",
+  "candidate_sha256": "9a19a893b59a96e12e6674157e52b927bf9d97aca4064b951fb9042b8b5830e6",
+  "original_token_sha256": "0127ac217adfe2bfadd6e20c85899585a8085c3b78aaf1ee2551ec7f6b857eed",
+  "candidate_token_sha256": "95a614fa8a4d3c9d6adee402810adb9e477e99169dc2043b57bd184ef9499cab",
+  "execution_tokens_changed": "false",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.4.26",
+  "candidate_solc_version": "0.4.26"
+}

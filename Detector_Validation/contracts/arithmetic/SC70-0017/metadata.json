@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0017",
+  "registered_order": 17,
+  "parent_attempt_id": "RA70-0017",
+  "contract_id": "integer-overflow/integer_overflow_1.sol",
+  "category": "arithmetic",
+  "original_path": "contracts/arithmetic/SC70-0017/original.sol",
+  "candidate_path": "contracts/arithmetic/SC70-0017/candidate.sol",
+  "original_sha256": "83e9a5f439f5bf66c9a9aeb063c06c466df638987c14bdd3977b0bb159376b1c",
+  "candidate_sha256": "f6a3d67bd3e7c1d6105412f2896831fd3f78037b1de41e361df4c829e9ca10fd",
+  "original_token_sha256": "5337b953eeff060f7189e7a00173b6495aa62535aaa98a1b4caa971ec668be30",
+  "candidate_token_sha256": "217e95ef85da5f11611ba4e3e0e804008b4f2b225bb153b3519261ad16397316",
+  "execution_tokens_changed": "false",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.4.26",
+  "candidate_solc_version": "0.4.26"
+}

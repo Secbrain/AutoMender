@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0061",
+  "registered_order": 61,
+  "parent_attempt_id": "RD70-0061",
+  "contract_id": "time_manipulation/blackjack.sol",
+  "category": "block_dependence",
+  "original_path": "contracts/block_dependence/SC70-0061/original.sol",
+  "candidate_path": "contracts/block_dependence/SC70-0061/candidate.sol",
+  "original_sha256": "796a988fb2ab87541a8d8d21bd33902eaa1c6fbdc57aaba8a807c5979e670e5d",
+  "candidate_sha256": "34ec729c67472a8a07f8542c7df7121ddb3548008d43de99cd2741571d394800",
+  "original_token_sha256": "bd75d62df226e6601ca9e3a2ccaa1f259f19b1bb2417c3e10481ea31b204e55b",
+  "candidate_token_sha256": "2031b7baac90c014537315d569344a3fb0b14db97ea2a12e8ef053b00cf226a9",
+  "execution_tokens_changed": "false",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.6.12",
+  "candidate_solc_version": "0.4.26"
+}

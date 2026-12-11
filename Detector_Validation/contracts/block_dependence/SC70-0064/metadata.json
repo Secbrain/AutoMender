@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0064",
+  "registered_order": 64,
+  "parent_attempt_id": "RD70-0064",
+  "contract_id": "time_manipulation/guess_the_random_number.sol",
+  "category": "block_dependence",
+  "original_path": "contracts/block_dependence/SC70-0064/original.sol",
+  "candidate_path": "contracts/block_dependence/SC70-0064/candidate.sol",
+  "original_sha256": "ff299c8b9c88dcb44bb0131689337da076a7168e66964e88b723a96665c57720",
+  "candidate_sha256": "72909a1e461c5c12a426ebd3438ec18fb108e44441593d02914918814674a2bb",
+  "original_token_sha256": "688ad89c258465c4de71d86de4d183c161a39ebec38bf0551b65666daf48f1cf",
+  "candidate_token_sha256": "6c4c5f4e8c993e7214dff9faba1b3779311d693a76f3bf743f6a348d28b34fd2",
+  "execution_tokens_changed": "false",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.6.12",
+  "candidate_solc_version": "0.4.26"
+}

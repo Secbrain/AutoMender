@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0056",
+  "registered_order": 56,
+  "parent_attempt_id": "MR70-0056",
+  "contract_id": "tod/eth_tx_order_dependence_minimal.sol",
+  "category": "transaction_dependence",
+  "original_path": "contracts/transaction_dependence/SC70-0056/original.sol",
+  "candidate_path": "contracts/transaction_dependence/SC70-0056/candidate.sol",
+  "original_sha256": "c92debe8edd2e8e40a9c5760f89dcd360fa662c5df0865fea2c48fb749be28b1",
+  "candidate_sha256": "ce8e1406b388260e8d49d9e7121bf807c98793ab3627be9575b814729e363918",
+  "original_token_sha256": "17ba65547d13aa4184c7d90adf739309f614d225f9b9e97e384686e6b677b1bf",
+  "candidate_token_sha256": "76817bcd19d260ec0a4152899033d496901b7acd0ee7bda86b5e23f14825d442",
+  "execution_tokens_changed": "true",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.4.26",
+  "candidate_solc_version": "0.4.26"
+}

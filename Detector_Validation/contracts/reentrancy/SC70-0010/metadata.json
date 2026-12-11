@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0010",
+  "registered_order": 10,
+  "parent_attempt_id": "RA70-0010",
+  "contract_id": "reentrancy/etherstore.sol",
+  "category": "reentrancy",
+  "original_path": "contracts/reentrancy/SC70-0010/original.sol",
+  "candidate_path": "contracts/reentrancy/SC70-0010/candidate.sol",
+  "original_sha256": "65ebf5f1365b215be63ed205db09f682c305ba20a57ed251e436c8e4ac7a5a24",
+  "candidate_sha256": "84e7050f8839a1e380e462afbb3315b4e836952fcede7646785eca27a5bbb320",
+  "original_token_sha256": "c6d894ac1e3ef00470645b07e2fd4feb0b4be8e41851aa703459764417ff749b",
+  "candidate_token_sha256": "c6d894ac1e3ef00470645b07e2fd4feb0b4be8e41851aa703459764417ff749b",
+  "execution_tokens_changed": "true",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.4.26",
+  "candidate_solc_version": "0.4.26"
+}

@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0070",
+  "registered_order": 70,
+  "parent_attempt_id": "RD70-0070",
+  "contract_id": "time_manipulation/etheraffle.sol",
+  "category": "block_dependence",
+  "original_path": "contracts/block_dependence/SC70-0070/original.sol",
+  "candidate_path": "contracts/block_dependence/SC70-0070/candidate.sol",
+  "original_sha256": "cce696787b8c151154e83aa4b40c680c379a6ae5bea2a3fed58d49eaf4b2a108",
+  "candidate_sha256": "4a2cf257c19e15ed12a5e981e86b193346cae0b961abdcb669544fbde201c1bb",
+  "original_token_sha256": "41e721550e0fc9cdd27e4e483d97515e20dbac93075033d8743cbb249ef196d0",
+  "candidate_token_sha256": "8caca163a30a386c0b31db1b7f7028d59505dcc67f6cd901aefe430185eff609",
+  "execution_tokens_changed": "false",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.6.12",
+  "candidate_solc_version": "0.4.26"
+}

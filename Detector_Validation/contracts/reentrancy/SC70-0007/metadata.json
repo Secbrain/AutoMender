@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0007",
+  "registered_order": 7,
+  "parent_attempt_id": "RA70-0007",
+  "contract_id": "reentrancy/reentrance.sol",
+  "category": "reentrancy",
+  "original_path": "contracts/reentrancy/SC70-0007/original.sol",
+  "candidate_path": "contracts/reentrancy/SC70-0007/candidate.sol",
+  "original_sha256": "94b59a5d836be7712f981b52f3621ed67a824c765abec05e2972a21ad5cd9c12",
+  "candidate_sha256": "66b9e23eeb8883789ce07aed18094839a05779bd28ea9ca4eaf0fe1bf18fbc35",
+  "original_token_sha256": "b875da4aef7b829349682dbaabae8d800728f4462f1e7fd2a961558f2957d04a",
+  "candidate_token_sha256": "94a8a7c5c8a571089d299ffc0a0303aa434ccf7f47e5e559b0b78a1bc9a8b9e4",
+  "execution_tokens_changed": "false",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.4.26",
+  "candidate_solc_version": "0.4.26"
+}

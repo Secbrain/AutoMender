@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0045",
+  "registered_order": 45,
+  "parent_attempt_id": "MR70-0045",
+  "contract_id": "tx-origin/tx_origin_0.5.1_mask.sol",
+  "category": "access_control",
+  "original_path": "contracts/access_control/SC70-0045/original.sol",
+  "candidate_path": "contracts/access_control/SC70-0045/candidate.sol",
+  "original_sha256": "a443b57db0825149d84ed2d0099329be1dc64c38e700903eff2058c404d8f30b",
+  "candidate_sha256": "d6fe0e1cd59884b3f101f5965e67c544fb05bfcb988ef17b1450848153a0028c",
+  "original_token_sha256": "fe8101238e8de7df8bb4a365285c0e2754451d9e83ee7661eb1eaee80e3377a6",
+  "candidate_token_sha256": "653491e14689c0e1743abd9cd38f18b26d2e8ae3d866d10b657f0d997c3aabb1",
+  "execution_tokens_changed": "false",
+  "original_solc_version": "0.5.17",
+  "reference_solc_version": "0.5.17",
+  "candidate_solc_version": "0.5.17"
+}

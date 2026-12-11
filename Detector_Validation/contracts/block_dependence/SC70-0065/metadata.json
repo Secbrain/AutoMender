@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0065",
+  "registered_order": 65,
+  "parent_attempt_id": "RD70-0065",
+  "contract_id": "time_manipulation/lottopollo.sol",
+  "category": "block_dependence",
+  "original_path": "contracts/block_dependence/SC70-0065/original.sol",
+  "candidate_path": "contracts/block_dependence/SC70-0065/candidate.sol",
+  "original_sha256": "a64be0b13a51aacffb60723efe6ee96cd37d0dba8a43888b3f184d30ce0b9539",
+  "candidate_sha256": "f4dadd34744c0ac6e7b97f9faa4f85b51df350c7de403e2dbe14663b916d5d91",
+  "original_token_sha256": "4c823efc97fd5f093a3e45023efc7bab20fc9062e3e37de975d2b80b50ade493",
+  "candidate_token_sha256": "be3308ee8e3e8d1636cf942e0887e2baf53104a1e2a87419c8aeb5f60823a0b1",
+  "execution_tokens_changed": "false",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.6.12",
+  "candidate_solc_version": "0.4.26"
+}

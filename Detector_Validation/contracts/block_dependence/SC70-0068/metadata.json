@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0068",
+  "registered_order": 68,
+  "parent_attempt_id": "RD70-0068",
+  "contract_id": "time_manipulation/lucky_doubler.sol",
+  "category": "block_dependence",
+  "original_path": "contracts/block_dependence/SC70-0068/original.sol",
+  "candidate_path": "contracts/block_dependence/SC70-0068/candidate.sol",
+  "original_sha256": "8016c04edede51dcc19281e12f4d3bb8ce9268ff74fbdecbcf8d5b419fbe1625",
+  "candidate_sha256": "6f6481714cb572811f0f8d32d7e2349fb1be7eb87a5d8af3d37f098c9a9b71a8",
+  "original_token_sha256": "5f1a31b0e4a39ce1682bdef05cdd98b88b00861980dd66bb2087f793cb0d1cc8",
+  "candidate_token_sha256": "5fa50f4b626aeb7ca6161c1192106a9620b90277b27132a181db7e3bc14f89d0",
+  "execution_tokens_changed": "false",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.6.12",
+  "candidate_solc_version": "0.4.26"
+}

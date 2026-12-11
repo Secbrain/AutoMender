@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0062",
+  "registered_order": 62,
+  "parent_attempt_id": "RD70-0062",
+  "contract_id": "time_manipulation/roulette.sol",
+  "category": "block_dependence",
+  "original_path": "contracts/block_dependence/SC70-0062/original.sol",
+  "candidate_path": "contracts/block_dependence/SC70-0062/candidate.sol",
+  "original_sha256": "32c4698a5f5c0c2acb49e0b0f94f68d855b576630fdd6ded4e351763b980a7af",
+  "candidate_sha256": "fab1c6c6e3ee1a2ff61fb4a9bf5a70ee10eb75c4aaa54b2d215602a4e28df81d",
+  "original_token_sha256": "08d071c77ce1274c6be70cba5058866cf2d384217a5c9bd78cbca1e43dec9e41",
+  "candidate_token_sha256": "483c4340d3c017fc025577e3112281c21a02678401c077301e0b23d570c13a8f",
+  "execution_tokens_changed": "true",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.6.12",
+  "candidate_solc_version": "0.4.26"
+}

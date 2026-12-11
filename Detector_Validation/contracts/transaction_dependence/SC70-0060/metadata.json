@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0060",
+  "registered_order": 60,
+  "parent_attempt_id": "RA70-0060",
+  "contract_id": "tod/ERC20.sol",
+  "category": "transaction_dependence",
+  "original_path": "contracts/transaction_dependence/SC70-0060/original.sol",
+  "candidate_path": "contracts/transaction_dependence/SC70-0060/candidate.sol",
+  "original_sha256": "62092155c3743314d5a16863f1962c4fbc65c16e887463766e62143facb1bb9a",
+  "candidate_sha256": "4787827b58cb500a1b4ecbe6f3b8848c1c9bdd5f6b5cc87403910dd1fffd5486",
+  "original_token_sha256": "fd3dd08dd018b130f08a06762c09debc09a89fabda3b4cfd8f633a40df54748e",
+  "candidate_token_sha256": "ef09c552205af0c96b5af2258336661cf1e445fc7df49491e1c1cfab7a1cf601",
+  "execution_tokens_changed": "true",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.4.26",
+  "candidate_solc_version": "0.4.26"
+}

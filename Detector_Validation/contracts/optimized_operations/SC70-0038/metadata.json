@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0038",
+  "registered_order": 38,
+  "parent_attempt_id": "RA70-0038",
+  "contract_id": "send-transfer/send-transfer.sol",
+  "category": "optimized_operations",
+  "original_path": "contracts/optimized_operations/SC70-0038/original.sol",
+  "candidate_path": "contracts/optimized_operations/SC70-0038/candidate.sol",
+  "original_sha256": "5ea41cad5b5613ee6bb26d5cef23b931bb9592b691869cd9c43eb0e35002aeb3",
+  "candidate_sha256": "c13a7354a6a61b5b95640b23f74cc58fd9e0d000dfa19ab2d12f88dbd4525dba",
+  "original_token_sha256": "642ccfa17f03d412df9aa61710bb50764321bf8f69f22e5ff3b2706c27422f96",
+  "candidate_token_sha256": "a8b6318b0fd1cb52ef94cadfb74b4452409e76d3267bac028708a817434db2f1",
+  "execution_tokens_changed": "true",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.4.26",
+  "candidate_solc_version": "0.4.26"
+}

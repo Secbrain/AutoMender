@@ -1,0 +1,17 @@
+{
+  "attempt_id": "SC70-0067",
+  "registered_order": 67,
+  "parent_attempt_id": "RA70-0067",
+  "contract_id": "time_manipulation/old_blockhash.sol",
+  "category": "block_dependence",
+  "original_path": "contracts/block_dependence/SC70-0067/original.sol",
+  "candidate_path": "contracts/block_dependence/SC70-0067/candidate.sol",
+  "original_sha256": "549d2a0e490f40dafac3fe832546953e871541b81c9aace3829b0ed75243a505",
+  "candidate_sha256": "98442d92d8f37d55de874575dec8b1f59f6c46a629004f321d8dc85afae79c56",
+  "original_token_sha256": "f15e8ece28376b7133fb0a2ab6e36b1e38b9ba612a1a5e905bd9b068c2afdc72",
+  "candidate_token_sha256": "2a9d76a2ae20c7425d98a8bb9f92247594bca5c8bfe6be817f98b97b45599d01",
+  "execution_tokens_changed": "true",
+  "original_solc_version": "0.4.26",
+  "reference_solc_version": "0.6.12",
+  "candidate_solc_version": "0.4.26"
+}
