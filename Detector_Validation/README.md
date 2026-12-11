@@ -12,7 +12,7 @@
 
 </div>
 
-This directory provides 70 reconstructed, reference-assisted repair/control attempts across the seven bug categories used in AutoMender's evaluation. Each attempt links an original contract, a candidate repair, and source metadata to a row in the [review workbook](sample_review_70.xlsx).
+This directory provides 70 repair attempts across the seven bug categories used in AutoMender's evaluation. Each attempt links an original contract, a candidate repair, and source metadata to a row in the [review workbook](sample_review_70.xlsx).
 
 The package supports case-level inspection of detector acceptance and manual review, including the disagreements discussed in Table XIV.
 
