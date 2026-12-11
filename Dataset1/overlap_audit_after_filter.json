@@ -1,0 +1,153 @@
+{
+  "definitions": {
+    "raw": "SHA-256 of file bytes",
+    "text": "SHA-256 after UTF-8 decoding, BOM removal, and LF normalization",
+    "token": "SHA-256 of Solidity-like lexical tokens after comment and whitespace removal; identifiers and literals are preserved",
+    "containment_min_tokens": 50
+  },
+  "test_sets": {
+    "Dataset1": {
+      "files": 156,
+      "raw": {
+        "unique": 155,
+        "duplicate_groups": 1,
+        "duplicate_excess": 1,
+        "affected": 2
+      },
+      "text": {
+        "unique": 155,
+        "duplicate_groups": 1,
+        "duplicate_excess": 1,
+        "affected": 2
+      },
+      "token": {
+        "unique": 153,
+        "duplicate_groups": 3,
+        "duplicate_excess": 3,
+        "affected": 6
+      }
+    },
+    "Dataset2": {
+      "files": 13413,
+      "raw": {
+        "unique": 13026,
+        "duplicate_groups": 387,
+        "duplicate_excess": 387,
+        "affected": 774
+      },
+      "text": {
+        "unique": 13026,
+        "duplicate_groups": 387,
+        "duplicate_excess": 387,
+        "affected": 774
+      },
+      "token": {
+        "unique": 12716,
+        "duplicate_groups": 603,
+        "duplicate_excess": 697,
+        "affected": 1300
+      }
+    },
+    "Dataset3": {
+      "files": 29,
+      "raw": {
+        "unique": 28,
+        "duplicate_groups": 1,
+        "duplicate_excess": 1,
+        "affected": 2
+      },
+      "text": {
+        "unique": 28,
+        "duplicate_groups": 1,
+        "duplicate_excess": 1,
+        "affected": 2
+      },
+      "token": {
+        "unique": 28,
+        "duplicate_groups": 1,
+        "duplicate_excess": 1,
+        "affected": 2
+      }
+    }
+  },
+  "paired_training": {
+    "csv_rows": 4465,
+    "fragments": 8930,
+    "fragment_internal_duplicates": {
+      "text": {
+        "unique": 8347,
+        "duplicate_groups": 250,
+        "duplicate_excess": 583,
+        "affected": 833
+      },
+      "token": {
+        "unique": 7763,
+        "duplicate_groups": 633,
+        "duplicate_excess": 1167,
+        "affected": 1800
+      }
+    },
+    "datasets": {
+      "Dataset1": {
+        "test_documents": 156,
+        "whole_text_matching_fragments": 0,
+        "whole_token_matching_fragments": 0,
+        "contained_text_fragments_min_50_tokens": 0,
+        "contained_token_fragments_min_50_tokens": 0,
+        "test_documents_with_contained_text_min_50_tokens": 0,
+        "test_documents_with_contained_token_min_50_tokens": 0,
+        "containment_audited": true
+      },
+      "Dataset2": {
+        "test_documents": 13413,
+        "whole_text_matching_fragments": 0,
+        "whole_token_matching_fragments": 0,
+        "contained_text_fragments_min_50_tokens": null,
+        "contained_token_fragments_min_50_tokens": null,
+        "test_documents_with_contained_text_min_50_tokens": null,
+        "test_documents_with_contained_token_min_50_tokens": null,
+        "containment_audited": false
+      },
+      "Dataset3": {
+        "test_documents": 29,
+        "whole_text_matching_fragments": 0,
+        "whole_token_matching_fragments": 0,
+        "contained_text_fragments_min_50_tokens": null,
+        "contained_token_fragments_min_50_tokens": null,
+        "test_documents_with_contained_text_min_50_tokens": null,
+        "test_documents_with_contained_token_min_50_tokens": null,
+        "containment_audited": false
+      }
+    }
+  },
+  "semantic_training": {
+    "Dataset1": {
+      "test_documents": 156,
+      "matching_test_documents_raw": 0,
+      "matching_test_documents_text": 0,
+      "matching_test_documents_token": 0
+    },
+    "Dataset2": {
+      "test_documents": 13413,
+      "matching_test_documents_raw": 0,
+      "matching_test_documents_text": 0,
+      "matching_test_documents_token": 0
+    },
+    "Dataset3": {
+      "test_documents": 29,
+      "matching_test_documents_raw": 0,
+      "matching_test_documents_text": 0,
+      "matching_test_documents_token": 0
+    },
+    "corpus": {
+      "files": 73391,
+      "bytes": 1075736361,
+      "unique_raw": 70932,
+      "unique_text": 70926,
+      "unique_token": 69796,
+      "duplicate_excess_raw": 2459,
+      "duplicate_excess_text": 2465,
+      "duplicate_excess_token": 3595
+    }
+  }
+}
